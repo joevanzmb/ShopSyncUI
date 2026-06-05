@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopSync Dashboard</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Icons -->
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <div class="logo-icon">
+        <i class='bx bx-sync'></i>
+      </div>
+      <h2>ShopSync</h2>
+    </div>
+    
+    <nav class="sidebar-nav">
+      <ul class="nav-list">
+        <li class="nav-item active">
+          <a href="#" class="nav-link">
+            <i class='bx bx-grid-alt'></i>
+            <span>Dashboard</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link">
+            <i class='bx bx-box'></i>
+            <span>Products</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link">
+            <i class='bx bx-cart'></i>
+            <span>Orders</span>
+            <span class="badge">12</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link">
+            <i class='bx bx-user'></i>
+            <span>Customers</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link">
+            <i class='bx bx-store-alt'></i>
+            <span>Shopee Integration</span>
+          </a>
+        </li>
+      </ul>
+      
+      <div class="nav-divider"></div>
+      
+      <ul class="nav-list">
+        <li class="nav-item">
+          <a href="#" class="nav-link">
+            <i class='bx bx-cog'></i>
+            <span>Settings</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link">
+            <i class='bx bx-log-out'></i>
+            <span>Logout</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+    
+    <div class="sidebar-footer">
+      <div class="sync-status">
+        <div class="pulse-indicator"></div>
+        <span>Shopee API Connected</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <h1 class="page-title">Overview</h1>
+        <p class="page-subtitle">Welcome back, Joe. Here's what's happening with your store.</p>
+      </div>
+      
+      <div class="topbar-right">
+        <div class="search-bar">
+          <i class='bx bx-search'></i>
+          <input type="text" placeholder="Search orders, products...">
+        </div>
+        
+        <button class="icon-btn">
+          <i class='bx bx-bell'></i>
+          <span class="notification-dot"></span>
+        </button>
+        
+        <div class="user-profile">
+          <img src="https://ui-avatars.com/api/?name=Joe+Vanz&background=0D9488&color=fff" alt="User Avatar" class="avatar">
+        </div>
+      </div>
+    </header>
+
+    <!-- Dashboard Content -->
+    <div class="dashboard-container">
+      
+      <!-- Stats Cards -->
+      <section class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-icon" style="background: rgba(13, 148, 136, 0.1); color: var(--primary);">
+            <i class='bx bx-dollar-circle'></i>
+          </div>
+          <div class="stat-details">
+            <h3>Total Sales</h3>
+            <p class="stat-value">Rp 24.500.000</p>
+            <span class="stat-change positive"><i class='bx bx-up-arrow-alt'></i> +12.5%</span>
+          </div>
+        </div>
+        
+        <div class="stat-card">
+          <div class="stat-icon" style="background: rgba(59, 130, 246, 0.1); color: #3b82f6;">
+            <i class='bx bx-package'></i>
+          </div>
+          <div class="stat-details">
+            <h3>Active Orders</h3>
+            <p class="stat-value">142</p>
+            <span class="stat-change positive"><i class='bx bx-up-arrow-alt'></i> +4.2%</span>
+          </div>
+        </div>
+        
+        <div class="stat-card">
+          <div class="stat-icon" style="background: rgba(245, 158, 11, 0.1); color: #f59e0b;">
+            <i class='bx bx-error'></i>
+          </div>
+          <div class="stat-details">
+            <h3>Low Stock Items</h3>
+            <p class="stat-value">8</p>
+            <span class="stat-change negative"><i class='bx bx-down-arrow-alt'></i> Needs Action</span>
+          </div>
+        </div>
+        
+        <div class="stat-card">
+          <div class="stat-icon" style="background: rgba(16, 185, 129, 0.1); color: #10b981;">
+            <i class='bx bx-refresh'></i>
+          </div>
+          <div class="stat-details">
+            <h3>Last Sync</h3>
+            <p class="stat-value">5 mins ago</p>
+            <span class="stat-change neutral"><i class='bx bx-check'></i> All Systems Go</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Main Data Section -->
+      <section class="data-section">
+        <div class="data-header">
+          <h2>Recent Shopee Orders</h2>
+          <button class="btn-primary">
+            <i class='bx bx-sync'></i> Sync Now
+          </button>
+        </div>
+        
+        <div class="table-container">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Order ID</th>
+                <th>Customer</th>
+                <th>Date</th>
+                <th>Amount</th>
+                <th>Status</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>#SHP-98321</strong></td>
+                <td>
+                  <div class="customer-info">
+                    <img src="https://ui-avatars.com/api/?name=Budi+S&background=random" alt="Avatar">
+                    <span>Budi Santoso</span>
+                  </div>
+                </td>
+                <td>Oct 24, 2023</td>
+                <td>Rp 450.000</td>
+                <td><span class="status-badge status-processing">Processing</span></td>
+                <td>
+                  <button class="action-btn"><i class='bx bx-dots-vertical-rounded'></i></button>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>#SHP-98320</strong></td>
+                <td>
+                  <div class="customer-info">
+                    <img src="https://ui-avatars.com/api/?name=Ani+M&background=random" alt="Avatar">
+                    <span>Ani Maharani</span>
+                  </div>
+                </td>
+                <td>Oct 24, 2023</td>
+                <td>Rp 125.000</td>
+                <td><span class="status-badge status-shipped">Shipped</span></td>
+                <td>
+                  <button class="action-btn"><i class='bx bx-dots-vertical-rounded'></i></button>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>#SHP-98319</strong></td>
+                <td>
+                  <div class="customer-info">
+                    <img src="https://ui-avatars.com/api/?name=Dewi+K&background=random" alt="Avatar">
+                    <span>Dewi Kusuma</span>
+                  </div>
+                </td>
+                <td>Oct 23, 2023</td>
+                <td>Rp 850.000</td>
+                <td><span class="status-badge status-delivered">Delivered</span></td>
+                <td>
+                  <button class="action-btn"><i class='bx bx-dots-vertical-rounded'></i></button>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>#SHP-98318</strong></td>
+                <td>
+                  <div class="customer-info">
+                    <img src="https://ui-avatars.com/api/?name=Rudi+H&background=random" alt="Avatar">
+                    <span>Rudi Hermawan</span>
+                  </div>
+                </td>
+                <td>Oct 23, 2023</td>
+                <td>Rp 210.000</td>
+                <td><span class="status-badge status-cancelled">Cancelled</span></td>
+                <td>
+                  <button class="action-btn"><i class='bx bx-dots-vertical-rounded'></i></button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+    </div>
+  </main>
+</body>
+</html>
